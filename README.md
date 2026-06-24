@@ -1,4 +1,4 @@
-# QR Code Generator
+# QR Code Generator Python 🐍
 
 ## > A beginner-friendly Python project that converts text and URLs into scannable QR codes using the qrcode and Pillow libraries.
 
